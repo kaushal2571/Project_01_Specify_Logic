@@ -1,0 +1,10 @@
+INDEPENDENT TRUTH TABLE VERIFICATION
+------------------------------------
+Total CSV rows: 16
+Possible combinations: 16
+Unique combinations found: 16
+Missing combinations: 0
+Duplicate combinations: 0
+Output errors: 0
+
+FINAL RESULT: PASS

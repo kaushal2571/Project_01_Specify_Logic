@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Output = 1,Output = 1,PASS,T01_validation.txt
+T02,Missing input,Input rejected,Input rejected: input_a is missing,PASS,T02_validation.txt
+T03,Constraint violation,Input rejected,Input rejected: input_a must be 0 or 1,PASS,T03_validation.txt
